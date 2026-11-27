@@ -227,6 +227,75 @@ main {
   color: var(--cor-texto-suave);
 }
 
+/* Carregando */
+.mensagem-carregando {
+  margin: 0 0 var(--espaco-medio);
+  color: var(--cor-texto-suave);
+}
+
+.card-esqueleto {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.esqueleto-linha {
+  height: 12px;
+  background-color: var(--cor-borda);
+  border-radius: 6px;
+  animation: piscar 1.2s infinite;
+}
+
+.esqueleto-nome {
+  width: 70%;
+  height: 16px;
+}
+
+.esqueleto-status {
+  width: 45%;
+}
+
+.esqueleto-origem {
+  width: 60%;
+}
+
+@keyframes piscar {
+  0% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+
+/* Erro */
+.mensagem-erro {
+  padding: var(--espaco-medio);
+  text-align: center;
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-morto);
+  border-radius: var(--borda-arredondada);
+}
+
+.mensagem-erro p {
+  margin: 0 0 var(--espaco-medio);
+  color: var(--cor-morto);
+}
+
+.mensagem-erro button {
+  height: 44px;
+  padding: 0 var(--espaco-medio);
+  font-size: 14px;
+  color: var(--cor-texto);
+  background-color: var(--cor-morto);
+  border: none;
+  border-radius: var(--borda-arredondada);
+  cursor: pointer;
+}
+
 /* Episódios */
 .lista-episodios {
   display: grid;
