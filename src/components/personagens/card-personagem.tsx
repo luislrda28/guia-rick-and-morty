@@ -1,4 +1,4 @@
-import type { Personagem } from "../../data/personagens"
+import type { Personagem } from "../../cases/personagens/dtos/personagem"
 
 type CardPersonagemProps = {
     personagem: Personagem

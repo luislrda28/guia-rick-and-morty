@@ -5,12 +5,14 @@ import { Rodape } from "./components/layout/rodape"
 import { Apresentacao } from "./components/apresentacao"
 import { ListaPersonagens } from "./components/personagens/lista-personagens"
 import { ListaEpisodios } from "./components/episodios/lista-episodios"
-import { personagens } from "./data/personagens"
 import { episodios } from "./data/episodios"
 import { listaStatus } from "./data/status"
+import { usePersonagens } from "./cases/personagens/hooks/use-personagens"
 
 function App() {
   const [statusAtivo, setStatusAtivo] = useState('todos')
+
+  const { personagens } = usePersonagens()
 
   function handleSelecionarStatus(alias: string) {
     setStatusAtivo(alias)

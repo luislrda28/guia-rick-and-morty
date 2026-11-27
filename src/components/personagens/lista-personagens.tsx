@@ -1,4 +1,4 @@
-import type { Personagem } from "../../data/personagens"
+import type { Personagem } from "../../cases/personagens/dtos/personagem"
 import type { Status } from "../../data/status"
 import { CardPersonagem } from "./card-personagem"
 import { FiltroStatus } from "./filtro-status"
