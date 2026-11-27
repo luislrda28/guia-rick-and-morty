@@ -184,10 +184,25 @@ main {
 }
 
 .card-personagem {
-  padding: var(--espaco-medio);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
   background-color: var(--cor-card);
   border: 1px solid var(--cor-borda);
   border-radius: var(--borda-arredondada);
+}
+
+.card-personagem img,
+.esqueleto-imagem {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  border-radius: var(--espaco-pequeno);
+}
+
+.card-personagem img {
+  object-fit: cover;
 }
 
 .card-personagem h3 {
@@ -233,17 +248,22 @@ main {
   color: var(--cor-texto-suave);
 }
 
-.card-esqueleto {
+.esqueleto-textos {
   display: flex;
   flex-direction: column;
+  flex: 1;
   gap: 10px;
+}
+
+.esqueleto-imagem,
+.esqueleto-linha {
+  background-color: var(--cor-borda);
+  animation: piscar 1.2s infinite;
 }
 
 .esqueleto-linha {
   height: 12px;
-  background-color: var(--cor-borda);
   border-radius: 6px;
-  animation: piscar 1.2s infinite;
 }
 
 .esqueleto-nome {
@@ -402,6 +422,12 @@ main {
     gap: var(--espaco-medio);
   }
 
+  .card-personagem img,
+  .esqueleto-imagem {
+    width: 120px;
+    height: 120px;
+  }
+
   .lista-episodios {
     grid-template-columns: 1fr 1fr 1fr;
     gap: var(--espaco-medio);
@@ -480,6 +506,12 @@ main {
   .lista-personagens {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
+  }
+
+  .card-personagem img,
+  .esqueleto-imagem {
+    width: 140px;
+    height: 140px;
   }
 
   .lista-episodios {
