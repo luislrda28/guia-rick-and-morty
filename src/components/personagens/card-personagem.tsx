@@ -1,4 +1,4 @@
-import type { Personagem } from "../../data/personagens"
+import type { Personagem } from "../../cases/personagens/dtos/personagem"
 
 type CardPersonagemProps = {
     personagem: Personagem
@@ -7,12 +7,16 @@ type CardPersonagemProps = {
 export function CardPersonagem({ personagem }: CardPersonagemProps) {
     return (
         <article className="card-personagem">
-            <h3>{ personagem.nome }</h3>
-            <p className={"status status-" + personagem.status}>
-                { personagem.status } · { personagem.especie }
-            </p>
-            <p className="rotulo">Origem</p>
-            <p className="origem">{ personagem.origem }</p>
+            <img src={personagem.imagem} alt={personagem.nome} />
+
+            <div>
+                <h3>{ personagem.nome }</h3>
+                <p className={"status status-" + personagem.status}>
+                    { personagem.status } · { personagem.especie }
+                </p>
+                <p className="rotulo">Origem</p>
+                <p className="origem">{ personagem.origem }</p>
+            </div>
         </article>
     )
 }

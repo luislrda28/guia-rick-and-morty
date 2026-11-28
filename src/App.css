@@ -184,10 +184,25 @@ main {
 }
 
 .card-personagem {
-  padding: var(--espaco-medio);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
   background-color: var(--cor-card);
   border: 1px solid var(--cor-borda);
   border-radius: var(--borda-arredondada);
+}
+
+.card-personagem img,
+.esqueleto-imagem {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  border-radius: var(--espaco-pequeno);
+}
+
+.card-personagem img {
+  object-fit: cover;
 }
 
 .card-personagem h3 {
@@ -225,6 +240,80 @@ main {
   margin: 0;
   font-size: 14px;
   color: var(--cor-texto-suave);
+}
+
+/* Carregando */
+.mensagem-carregando {
+  margin: 0 0 var(--espaco-medio);
+  color: var(--cor-texto-suave);
+}
+
+.esqueleto-textos {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+}
+
+.esqueleto-imagem,
+.esqueleto-linha {
+  background-color: var(--cor-borda);
+  animation: piscar 1.2s infinite;
+}
+
+.esqueleto-linha {
+  height: 12px;
+  border-radius: 6px;
+}
+
+.esqueleto-nome {
+  width: 70%;
+  height: 16px;
+}
+
+.esqueleto-status {
+  width: 45%;
+}
+
+.esqueleto-origem {
+  width: 60%;
+}
+
+@keyframes piscar {
+  0% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+
+/* Erro */
+.mensagem-erro {
+  padding: var(--espaco-medio);
+  text-align: center;
+  background-color: var(--cor-card);
+  border: 1px solid var(--cor-morto);
+  border-radius: var(--borda-arredondada);
+}
+
+.mensagem-erro p {
+  margin: 0 0 var(--espaco-medio);
+  color: var(--cor-morto);
+}
+
+.mensagem-erro button {
+  height: 44px;
+  padding: 0 var(--espaco-medio);
+  font-size: 14px;
+  color: var(--cor-texto);
+  background-color: var(--cor-morto);
+  border: none;
+  border-radius: var(--borda-arredondada);
+  cursor: pointer;
 }
 
 /* Episódios */
@@ -333,6 +422,12 @@ main {
     gap: var(--espaco-medio);
   }
 
+  .card-personagem img,
+  .esqueleto-imagem {
+    width: 120px;
+    height: 120px;
+  }
+
   .lista-episodios {
     grid-template-columns: 1fr 1fr 1fr;
     gap: var(--espaco-medio);
@@ -411,6 +506,12 @@ main {
   .lista-personagens {
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
+  }
+
+  .card-personagem img,
+  .esqueleto-imagem {
+    width: 140px;
+    height: 140px;
   }
 
   .lista-episodios {
